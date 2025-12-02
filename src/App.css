@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  margin: 0;
+  background-color: #1c1f1c;
+  color: white;
+  font-family: "Press Start 2P", monospace;
+}
+
+* {
+  image-rendering: pixelated;
+}
+
+.navbar {
+  background: linear-gradient(
+    to bottom,
+    #000000 0%,
+    #0b0b0b 40%,
+    #101010 100%
+  );
+  border-bottom: 3px solid #3b3b3b;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0px 0px 0px 2px #000, 
+              0px 0px 10px 2px rgba(0,0,0,0.8);
+}
+
+.navbar a {
+  color: #cfcfcf;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 12px;
+}
+
+.navbar a:hover {
+  color: white;
+  text-shadow: 0px 0px 6px #fff;
+}
+
+.container-landing {
+  background: linear-gradient(
+    to bottom,
+    #2e352e 0%,
+    #3c453c 50%,
+    #2c332c 100%
+  );
+  border: 4px solid #121512;
+  margin: 40px auto;
+  width: 90%;
+  padding: 40px;
+
+  box-shadow: 0px 0px 0px 3px #000;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.card-proyecto {
+  background: linear-gradient(to bottom, #171b17, #242b24);
+  width: 260px;
+  border: 4px solid #0e110e;
+  padding: 20px;
+
+  box-shadow: 0px 0px 0px 3px #000;
+}
+
+.card-proyecto h3 {
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.card-img {
+  background-color: #bbbbbb;
+  width: 100%;
+  height: 250px;
+  border: 3px solid #000;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  background: linear-gradient(to bottom, #4e4e4e, #2e2e2e);
+  color: white;
+  border: 3px solid black;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 10px;
+
+  box-shadow: 0px 0px 0px 3px #000;
+}
+
+button:hover {
+  background: linear-gradient(to bottom, #6e6e6e, #3a3a3a);
+  cursor: pointer;
+}
